@@ -1,0 +1,94 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0 20px;
+  background: #eee;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #004aad;
+  color: white;
+}
+
+.new-post, .posts-list {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-radius: 8px;
+}
+
+input[type=text], textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+.post {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.post-title {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.post-content {
+  margin: 6px 0;
+}
+
+.post-tags {
+  margin: 8px 0;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #ffcc00;
+  color: black;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-right: 8px;
+  user-select: none;
+}
+
+.post-buttons button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.post-buttons button.edit {
+  background-color: #28a745;
+  color: white;
+}
+
+.post-buttons button.delete {
+  background-color: #dc3545;
+  color: white;
+}
